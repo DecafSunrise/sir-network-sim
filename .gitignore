@@ -1,0 +1,11 @@
+# Files to ignore
+node_modules/
+.DS_Store
+*.log
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
